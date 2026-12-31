@@ -2,7 +2,7 @@
 
 **A turn-based medieval tactics game where you choose between a big army and a good one.**
 
-> **Status: in development.** The design is ready and coding starts on 4 January 2027. The first release is planned for 12 March 2027.
+> **Status: in development.** The design is ready and coding starts on 11 January 2027. The first release is planned for 18 March 2027.
 
 ![Concept of a river battle between a blue and a red army](docs/images/concept-battle.png)
 

@@ -19,10 +19,11 @@ I use Claude (Anthropic) to propose options, challenge ideas and run simulations
 | D-011 | 31 Dec 2026 | Design | Add counterattacks | Accepted |
 | D-012 | 31 Dec 2026 | Design | Add a banner in the centre of the board | Accepted |
 | D-013 | 31 Dec 2026 | Design | Give cavalry a charge and a clear trade-off | Accepted |
-| D-014 | 31 Dec 2026 | Production | Move the release from 19 February to 12 March | Accepted |
+| D-014 | 31 Dec 2026 | Production | Move the release from 19 February to 12 March | Replaced by D-018 |
 | D-015 | 31 Dec 2026 | Production | Leave all sound until the end | Accepted |
 | D-016 | 31 Dec 2026 | Interface | Make battles full screen on a 16×10 board | Accepted |
 | D-017 | 31 Dec 2026 | Scope | Leave a turn timer for version 2 | Accepted |
+| D-018 | 31 Dec 2026 | Production | Start after the holidays and release on 18 March | Accepted |
 
 ---
 
@@ -147,6 +148,13 @@ I use Claude (Anthropic) to propose options, challenge ideas and run simulations
 - **Decision:** no timer in v1. It may return as an optional mode.
 - **Why:** the game rewards thinking, and a timer would punish players who choose large armies.
 - **Trade-off:** battles may take longer than planned, so playtests will measure their length.
+
+## D-018: Start after the holidays and release on 18 March
+
+- **Options:** start on 4 January as planned, start on 11 January and use part of the buffer, or start on 11 January and move every date.
+- **Decision:** start on 11 January and move every date. The release goes from 12 to 18 March.
+- **Why:** the first week of January is still a holiday in Spain, and I want to enjoy it. I keep the full buffer for real problems.
+- **Trade-off:** the game comes out six days later, still more than three months before the CS50x deadline.
 
 ---
 

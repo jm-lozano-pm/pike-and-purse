@@ -1,6 +1,6 @@
 # Pike & Purse: Game Design Document
 
-**Author:** JM Lozano · **Status:** design approved, development starts on 4 January 2027 · **Last updated:** 31 December 2026
+**Author:** JM Lozano · **Status:** design approved, development starts on 11 January 2027 · **Last updated:** 31 December 2026
 
 Pike & Purse is a turn-based medieval tactics game for the browser. You buy an army with a limited budget, then fight the computer for control of a banner. A battle takes 5 to 15 minutes.
 
